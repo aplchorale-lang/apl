@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vidéos — APL Chorale de Madagascar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="navbar">
+  <a href="index.html" class="nav-logo"><span class="nav-logo-main">A · P · L</span><span class="nav-logo-sub">Chorale de Madagascar</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html#about">À Propos</a></li>
+    <li><a href="concerts.html">Concerts</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="videos.html" class="active">Vidéos</a></li>
+    <li><a href="actualites.html">Actualités</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <div class="nav-acts">
+    <a href="https://www.facebook.com/apl.antsampiderannylanitra/" target="_blank" class="btn-nfb">Facebook</a>
+    <a href="admin/index.html" class="btn-nadm">⚙ Admin</a>
+  </div>
+  <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+<div id="mobileMenu">
+  <button class="m-close" onclick="toggleMenu()">✕</button>
+  <a href="index.html" onclick="toggleMenu()">Accueil</a>
+  <a href="concerts.html" onclick="toggleMenu()">Concerts</a>
+  <a href="galerie.html" onclick="toggleMenu()">Galerie</a>
+  <a href="videos.html" onclick="toggleMenu()">Vidéos</a>
+  <a href="actualites.html" onclick="toggleMenu()">Actualités</a>
+</div>
+
+<div class="ph">
+  <div class="ctn">
+    <div class="s-lbl">Médiathèque</div>
+    <h1 class="s-ttl">Nos <em>Vidéos</em></h1>
+    <p>Concerts, répétitions, interviews… Retrouvez toutes les vidéos de la chorale APL.</p>
+  </div>
+</div>
+
+<section style="background:var(--nv)">
+  <div class="ctn">
+    <div class="vid-grid" id="videosFull"></div>
+    <div style="margin-top:48px;padding:30px;background:var(--nv3);border:1px solid var(--bd);text-align:center">
+      <p style="font-family:'Cormorant Garamond',serif;font-size:22px;margin-bottom:14px;color:var(--tx)">Plus de vidéos sur nos réseaux</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a href="https://www.facebook.com/apl.antsampiderannylanitra/videos" target="_blank" class="btn-g">Vidéos Facebook</a>
+        <a href="https://www.youtube.com/results?search_query=apl+chorale+madagascar" target="_blank" class="btn-o">Chercher sur YouTube</a>
+      </div>
+      <div class="ep-tip" style="margin-top:18px">
+        💡 <strong>Admin :</strong> Allez dans <a href="admin/index.html">Admin → Vidéos</a> pour ajouter des vidéos. Collez l'ID YouTube (ex : <code style="color:var(--go2)">dQw4w9WgXcQ</code>) pour afficher automatiquement miniature et lien.
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ctn">
+    <div class="ft-g">
+      <div class="ft-brand"><h3>Antsam-Pideran'ny Lanitra</h3><p class="tl">"La Musique Classique dans l'Âme Malagasy"</p><p>Chorale catholique fondée en 2001 à Antananarivo, Madagascar.</p></div>
+      <div class="ft-col"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="concerts.html">Concerts</a></li><li><a href="galerie.html">Galerie</a></li><li><a href="videos.html">Vidéos</a></li><li><a href="actualites.html">Actualités</a></li></ul></div>
+      <div class="ft-col"><h4>Contact</h4><ul><li><a href="mailto:choeurapl@gmail.com">choeurapl@gmail.com</a></li><li><a href="https://www.facebook.com/apl.antsampiderannylanitra/" target="_blank">Facebook</a></li><li><a href="admin/index.html">Admin</a></li></ul></div>
+    </div>
+    <div class="ft-bot"><span>© <span id="year"></span> Chorale APL — Antananarivo, Madagascar</span><span class="ft-credo">Hivavaka aho, … ary hampivavaka</span></div>
+  </div>
+</footer>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

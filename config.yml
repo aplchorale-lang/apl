@@ -1,0 +1,141 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+locale: 'fr'
+
+# ═══════════════════════════════════════
+# COLLECTIONS — chaque section correspond
+# à un type de contenu gérable depuis /admin
+# ═══════════════════════════════════════
+
+collections:
+
+  # ── ACTUALITÉS ──────────────────────
+  - name: "actualites"
+    label: "📰 Actualités"
+    label_singular: "Actualité"
+    folder: "content/actualites"
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    preview_path: "pages/actualites.html"
+    fields:
+      - { label: "Titre *", name: "titre", widget: "string" }
+      - { label: "Date *", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "DD/MM/YYYY" }
+      - label: "Catégorie"
+        name: "categorie"
+        widget: "select"
+        options: ["Annonce", "Concert", "Événement", "Prix & Distinctions", "Album", "Autre"]
+        default: "Annonce"
+      - { label: "Image principale", name: "image", widget: "image", required: false, hint: "Format recommandé : 1200×630 px" }
+      - { label: "Résumé (affiché dans la liste)", name: "resume", widget: "text", hint: "2-3 phrases maximum" }
+      - { label: "Contenu complet", name: "contenu", widget: "markdown" }
+      - { label: "📌 Épingler en haut de page", name: "epingle", widget: "boolean", default: false }
+
+  # ── CONCERTS ────────────────────────
+  - name: "concerts"
+    label: "🎼 Concerts & Événements"
+    label_singular: "Concert"
+    folder: "content/concerts"
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Titre *", name: "titre", widget: "string" }
+      - { label: "Date *", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "DD/MM/YYYY" }
+      - { label: "Heure", name: "heure", widget: "string", required: false, hint: "Ex: 14h00" }
+      - { label: "Lieu *", name: "lieu", widget: "string", hint: "Ex: Cathédrale d'Andohalo" }
+      - { label: "Ville", name: "ville", widget: "string", default: "Antananarivo" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Affiche / Photo", name: "image", widget: "image", required: false }
+      - label: "Statut"
+        name: "statut"
+        widget: "select"
+        options: ["upcoming", "past", "cancelled"]
+        default: "upcoming"
+      - { label: "Entrée gratuite ?", name: "gratuit", widget: "boolean", default: true }
+      - { label: "Lien événement Facebook", name: "lien_fb", widget: "string", required: false }
+
+  # ── GALERIE PHOTOS ──────────────────
+  - name: "galerie"
+    label: "📸 Galerie Photos"
+    label_singular: "Album photo"
+    folder: "content/galerie"
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    fields:
+      - { label: "Titre de l'album *", name: "titre", widget: "string" }
+      - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "DD/MM/YYYY" }
+      - { label: "Description", name: "description", widget: "text", required: false }
+      - label: "Photos"
+        name: "photos"
+        widget: "list"
+        allow_add: true
+        fields:
+          - { label: "Photo *", name: "image", widget: "image" }
+          - { label: "Légende", name: "legende", widget: "string", required: false }
+
+  # ── VIDÉOS ──────────────────────────
+  - name: "videos"
+    label: "🎬 Vidéos"
+    label_singular: "Vidéo"
+    folder: "content/videos"
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    fields:
+      - { label: "Titre *", name: "titre", widget: "string" }
+      - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "DD/MM/YYYY" }
+      - { label: "ID YouTube", name: "youtube_id", widget: "string", required: false, hint: "Partie après v= dans l'URL. Ex: pour https://youtube.com/watch?v=ABC123 → mettez ABC123" }
+      - { label: "URL Facebook (si pas YouTube)", name: "url_fb", widget: "string", required: false }
+      - { label: "Description", name: "description", widget: "text", required: false }
+      - label: "Catégorie"
+        name: "categorie"
+        widget: "select"
+        options: ["Concert", "Répétition", "Interview", "Clip", "Cérémonie", "Autre"]
+        default: "Concert"
+
+  # ── ALBUMS DISCOGRAPHIE ─────────────
+  - name: "albums"
+    label: "💿 Discographie"
+    label_singular: "Album"
+    folder: "content/albums"
+    create: true
+    delete: true
+    slug: "album-{{fields.numero}}"
+    fields:
+      - { label: "Numéro *", name: "numero", widget: "number", value_type: "int" }
+      - { label: "Titre *", name: "titre", widget: "string" }
+      - { label: "Année *", name: "annee", widget: "number", value_type: "int" }
+      - { label: "Jaquette", name: "image", widget: "image", required: false, hint: "Mettez le fichier image de la jaquette ici" }
+      - { label: "Format", name: "format", widget: "string", hint: "Ex: CD Audio + VCD" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Où l'acheter", name: "disponible", widget: "string", required: false }
+
+  # ── CONFIGURATION GÉNÉRALE ──────────
+  - name: "config"
+    label: "⚙️ Configuration du site"
+    files:
+      - label: "Informations générales"
+        name: "general"
+        file: "content/config/general.json"
+        fields:
+          - { label: "Nom de la chorale", name: "nom", widget: "string" }
+          - { label: "Slogan", name: "slogan", widget: "string" }
+          - { label: "Credo (en malgache)", name: "credo", widget: "string" }
+          - { label: "Adresse", name: "adresse", widget: "string" }
+          - { label: "Email principal", name: "email", widget: "string" }
+          - { label: "Téléphone 1 (Madagascar)", name: "tel1", widget: "string" }
+          - { label: "Téléphone 2 (Madagascar)", name: "tel2", widget: "string" }
+          - { label: "Téléphone 3 (Madagascar)", name: "tel3", widget: "string" }
+          - { label: "Téléphone France", name: "tel_france", widget: "string", required: false }
+          - { label: "URL Facebook", name: "facebook", widget: "string" }
+          - { label: "URL YouTube", name: "youtube", widget: "string", required: false }
+          - { label: "Message d'accueil (hero)", name: "hero_message", widget: "text", required: false }
+          - { label: "Photo hero (fond de la page d'accueil)", name: "hero_image", widget: "image", required: false }
+          - { label: "Photo du directeur", name: "directeur_photo", widget: "image", required: false }

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Concerts — APL Chorale de Madagascar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="navbar">
+  <a href="index.html" class="nav-logo"><span class="nav-logo-main">A · P · L</span><span class="nav-logo-sub">Chorale de Madagascar</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html#about">À Propos</a></li>
+    <li><a href="concerts.html" class="active">Concerts</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="videos.html">Vidéos</a></li>
+    <li><a href="actualites.html">Actualités</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <div class="nav-acts">
+    <a href="https://www.facebook.com/apl.antsampiderannylanitra/" target="_blank" class="btn-nfb">Facebook</a>
+    <a href="admin/index.html" class="btn-nadm">⚙ Admin</a>
+  </div>
+  <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+<div id="mobileMenu">
+  <button class="m-close" onclick="toggleMenu()">✕</button>
+  <a href="index.html" onclick="toggleMenu()">Accueil</a>
+  <a href="concerts.html" onclick="toggleMenu()">Concerts</a>
+  <a href="galerie.html" onclick="toggleMenu()">Galerie</a>
+  <a href="videos.html" onclick="toggleMenu()">Vidéos</a>
+  <a href="actualites.html" onclick="toggleMenu()">Actualités</a>
+</div>
+
+<div class="ph">
+  <div class="ctn">
+    <div class="s-lbl">Agenda</div>
+    <h1 class="s-ttl">Concerts & <em>Événements</em></h1>
+    <p>Tous nos concerts passés et à venir. Suivez notre <a href="https://www.facebook.com/apl.antsampiderannylanitra/" target="_blank" style="color:var(--go)">page Facebook</a> pour être informé en temps réel.</p>
+  </div>
+</div>
+
+<section style="background:var(--nv)">
+  <div class="ctn">
+    <div style="display:flex;gap:10px;margin-bottom:28px;flex-wrap:wrap">
+      <button class="btn-g btn-sm cf-btn" onclick="filterConcerts('all',this)">Tous</button>
+      <button class="btn-o btn-sm cf-btn" onclick="filterConcerts('upcoming',this)">À venir</button>
+      <button class="btn-o btn-sm cf-btn" onclick="filterConcerts('past',this)">Passés</button>
+    </div>
+    <div class="c-list" id="concertsFull"></div>
+  </div>
+</section>
+
+<section style="background:var(--nv2);padding:60px 0;text-align:center">
+  <div class="ctn">
+    <div class="s-lbl" style="justify-content:center">Invitation</div>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;margin-bottom:12px">Invitez l'APL pour votre <em style="font-style:italic;color:var(--go2)">événement</em></h2>
+    <p style="color:var(--tx2);font-size:14px;margin-bottom:26px;max-width:480px;margin-left:auto;margin-right:auto">Mariage, baptême, messe de funérailles, gala culturel… La chorale APL est disponible pour toutes vos célébrations.</p>
+    <a href="index.html#contact" class="btn-g">Nous contacter</a>
+  </div>
+</section>
+
+<footer>
+  <div class="ctn">
+    <div class="ft-g">
+      <div class="ft-brand"><h3>Antsam-Pideran'ny Lanitra</h3><p class="tl">"La Musique Classique dans l'Âme Malagasy"</p><p>Chorale catholique fondée en 2001 à Antananarivo, Madagascar.</p></div>
+      <div class="ft-col"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="concerts.html">Concerts</a></li><li><a href="galerie.html">Galerie</a></li><li><a href="videos.html">Vidéos</a></li><li><a href="actualites.html">Actualités</a></li></ul></div>
+      <div class="ft-col"><h4>Contact</h4><ul><li><a href="mailto:choeurapl@gmail.com">choeurapl@gmail.com</a></li><li><a href="https://www.facebook.com/apl.antsampiderannylanitra/" target="_blank">Facebook</a></li><li><a href="admin/index.html">Admin</a></li></ul></div>
+    </div>
+    <div class="ft-bot"><span>© <span id="year"></span> Chorale APL — Antananarivo, Madagascar</span><span class="ft-credo">Hivavaka aho, … ary hampivavaka</span></div>
+  </div>
+</footer>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

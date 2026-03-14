@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APL — Antsam-Pideran'ny Lanitra | Chorale de Madagascar</title>
+<meta name="description" content="Chorale catholique fondée en 2001 à Antananarivo. La musique classique dans l'âme malagasy.">
+<meta property="og:title" content="APL — Antsam-Pideran'ny Lanitra">
+<meta property="og:description" content="La Musique Classique dans l'Âme Malagasy. Chorale catholique de Madagascar depuis 2001.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">A · P · L</span>
+    <span class="nav-logo-sub">Chorale de Madagascar</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">À Propos</a></li>
+    <li><a href="concerts.html">Concerts</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="videos.html">Vidéos</a></li>
+    <li><a href="actualites.html">Actualités</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-acts">
+    <a href="https://www.facebook.com/apl.antsampiderannylanitra/" target="_blank" class="btn-nfb">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      Facebook
+    </a>
+    <a href="admin/index.html" class="btn-nadm">⚙ Admin</a>
+  </div>
+  <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+
+<div id="mobileMenu">
+  <button class="m-close" onclick="toggleMenu()">✕</button>
+  <a href="#about" onclick="toggleMenu()">À Propos</a>
+  <a href="concerts.html" onclick="toggleMenu()">Concerts</a>
+  <a href="galerie.html" onclick="toggleMenu()">Galerie</a>
+  <a href="videos.html" onclick="toggleMenu()">Vidéos</a>
+  <a href="actualites.html" onclick="toggleMenu()">Actualités</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="h-bg"></div>
+  <div id="heroBg"></div>
+  <div class="staff-lines">
+    <div class="sl"></div><div class="sl"></div><div class="sl"></div><div class="sl"></div><div class="sl"></div>
+  </div>
+  <div class="nf" style="left:8%;animation-duration:13s">♩</div>
+  <div class="nf" style="left:22%;animation-duration:17s;animation-delay:-5s;font-size:16px">♪</div>
+  <div class="nf" style="left:72%;animation-duration:15s;animation-delay:-9s">♫</div>
+  <div class="nf" style="left:88%;animation-duration:19s;animation-delay:-3s;font-size:18px">♬</div>
+  <div class="nf" style="left:50%;animation-duration:22s;animation-delay:-14s;font-size:14px">♩</div>
+
+  <div class="h-inner">
+    <div class="h-orn"><div class="ol l"></div><div class="ox">✦ ✦ ✦</div><div class="ol r"></div></div>
+    <p class="h-over">Fondée le 29 Septembre 2001 · Antananarivo, Madagascar</p>
+    <h1 class="h-h1">Chorale<br><span class="apl">APL</span></h1>
+    <p class="h-sub">Antsam-Pideran'ny Lanitra</p>
+    <p class="h-credo">"La Musique Classique dans l'Âme Malagasy"</p>
+    <div class="h-btns">
+      <a href="#about" class="btn-g">Découvrir l'APL</a>
+      <a href="concerts.html" class="btn-o">Nos Concerts</a>
+    </div>
+  </div>
+  <div class="h-scroll"><div class="sc-bar"></div>Défiler</div>
+</section>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="ctn">
+    <div class="stats-g">
+      <div class="stat reveal"><div class="stat-n">2001</div><div class="stat-l">Fondation</div></div>
+      <div class="stat reveal r1"><div class="stat-n" data-count="60" data-suffix="+">0</div><div class="stat-l">Choristes</div></div>
+      <div class="stat reveal r2"><div class="stat-n" data-count="5">0</div><div class="stat-l">Albums produits</div></div>
+      <div class="stat reveal r3"><div class="stat-n" data-count="4">0</div><div class="stat-l">Pupitres vocaux</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- À PROPOS -->
+<section id="about">
+  <div class="ctn">
+    <div class="about-g">
+      <div>
+        <div class="s-lbl reveal">À propos</div>
+        <h2 class="s-ttl reveal">Une chorale <em>catholique</em><br>au cœur de Madagascar</h2>
+        <div class="s-div reveal"></div>
+        <p class="reveal">La chorale <strong>Antsam-Pideran'ny Lanitra (A.P.L.)</strong> a été fondée le <strong>29 septembre 2001</strong> par Jean Jacques RANDRIANARIMANANA avec quelques amis catholiques du quartier Manarintsoa Atsimo, passionnés de musique classique.</p>
+        <p class="reveal">Un premier groupe de <strong>13 personnes</strong> a commencé l'étude du répertoire classique et des cantiques religieux. La convivialité et l'amour de l'évangélisation ont rapidement porté l'effectif à plus de <strong>60 choristes</strong> lycéens et universitaires.</p>
+        <div class="qblock reveal">
+          <blockquote>« Hivavaka aho, … ary hampivavaka »</blockquote>
+          <cite>Prions pour inciter les autres à prier — Credo de l'APL</cite>
+        </div>
+        <p class="reveal">La chorale siège au <strong>Lot B 294 Andranomanalina, Isotry — Antananarivo 101</strong>. Affiliée à la chapelle Saint Michel Amparibe, elle participe à la liturgie lors de deux messes par mois.</p>
+        <a href="actualites.html" class="btn-o reveal" style="margin-top:16px;display:inline-block">Toutes les actualités →</a>
+      </div>
+      <div class="acards">
+        <div class="acard reveal">
+          <div class="acard-ic">🎼</div>
+          <h4>Musique classique religieuse</h4>
+          <p>Handel, Haydn, John Rutter interprétés en malgache, complétés par les compositions originales de Jean Jacques RANDRIANARIMANANA et François RANDRIANASOLO.</p>
+        </div>
+        <div class="acard reveal r1">
+          <div class="acard-ic">✝️</div>
+          <h4>Engagement liturgique</h4>
+          <p>Messes, baptêmes, mariages, galas et grandes célébrations catholiques à Madagascar. L'APL chante là où la foi a besoin d'une voix.</p>
+        </div>
+        <div class="acard reveal r2">
+          <div class="acard-ic">🌍</div>
+          <h4>Rayonnement international</h4>
+          <p>Qualifiée pour le Festival Choral de Nancy (France), lauréate de concours nationaux, l'APL porte la musique classique malgache au-delà des frontières.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIRECTEUR -->
+<section id="director">
+  <div class="ctn">
+    <div class="dir-g">
+      <div class="reveal">
+        <div class="dir-frame">
+          <img src="images/directeur.jpg" alt="Jean Jacques Randrianarimanana" class="dir-photo"
+            onerror="this.style.display='none';document.getElementById('dirIni').style.display='block'">
+          <div class="dir-ini" id="dirIni" style="display:none">JJR</div>
+          <div class="dir-plate">
+            <h3>Jean Jacques Randrianarimanana</h3>
+            <p>Chef de chœur · Compositeur · Fondateur</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="s-lbl reveal">Direction musicale</div>
+        <h2 class="s-ttl reveal">Le compositeur<br><em>derrière l'APL</em></h2>
+        <div class="s-div reveal"></div>
+        <div class="dir-bio">
+          <p class="reveal">Jean Jacques RANDRIANARIMANANA est le fondateur et chef de chœur de l'APL depuis 2001. Compositeur et orchestrateur, il est l'auteur de nombreuses œuvres : l'oratorio <em>« Psaumes de la Paix »</em>, la comédie musicale <em>« L'Enfant Prodigue »</em>, et l'hymne d'accueil des reliques de Saint Don Bosco à Madagascar.</p>
+        </div>
+        <div class="achs reveal">
+          <div class="ach"><span class="ach-yr">2008</span><p>Crée ANTSA — 1er prix national « Raise Your Voice 2 » sur TV MBS</p></div>
+          <div class="ach"><span class="ach-yr">2011</span><p>Dirige l'APL à la messe de béatification du Pape Jean Paul II à Madagascar</p></div>
+          <div class="ach"><span class="ach-yr">2012</span><p>Compose l'hymne officiel des Reliques de Saint Don Bosco à Mahamasina</p></div>
+          <div class="ach"><span class="ach-yr">2012</span><p>Concert symphonique « Psaumes de la Paix » avec les orchestres Camérata & Musikanto</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUPITRES -->
+<section id="voices">
+  <div class="ctn">
+    <div class="s-lbl reveal">Les pupitres</div>
+    <h2 class="s-ttl reveal">Quatre voix, <em>une harmonie</em></h2>
+    <div class="voices-g">
+      <div class="vc reveal"><div class="vc-ic">🎵</div><div class="vc-n">Soprano</div><div class="vc-r">C4 — C6</div><div class="vc-d">Voix les plus aiguës, porteuses des mélodies principales et des envolées lyriques du répertoire classique.</div></div>
+      <div class="vc reveal r1"><div class="vc-ic">🎶</div><div class="vc-n">Alto</div><div class="vc-r">F3 — F5</div><div class="vc-d">Voix féminines graves, apportant profondeur et chaleur, tissant le fondement expressif de chaque composition.</div></div>
+      <div class="vc reveal r2"><div class="vc-ic">🎼</div><div class="vc-n">Ténor</div><div class="vc-r">C3 — C5</div><div class="vc-d">Voix masculines aiguës, dialoguant avec les soprani, portant les solos masculins du répertoire.</div></div>
+      <div class="vc reveal r3"><div class="vc-ic">🎹</div><div class="vc-n">Basse</div><div class="vc-r">E2 — E4</div><div class="vc-d">Socle harmonique de la chorale. Les basses ancrent chaque composition dans sa plénitude sonore.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ALBUMS -->
+<section id="albums">
+  <div class="ctn">
+    <div class="s-lbl reveal">Discographie</div>
+    <h2 class="s-ttl reveal">Cinq albums, <em>une mission</em></h2>
+    <div class="s-div reveal"></div>
+    <p class="reveal" style="max-width:580px;color:var(--tx2);font-size:15px;line-height:1.8">En vente à la <strong style="color:var(--tx)">Librairie Saint Paul Analakely</strong> et à la <strong style="color:var(--tx)">Librairie Catholique Antanimena</strong>, ainsi que dans quelques librairies provinciales à Madagascar.</p>
+    <div class="alb-grid" id="albumsGrid"></div>
+  </div>
+</section>
+
+<!-- ACTUALITÉS RÉCENTES -->
+<section style="background:var(--nv2)">
+  <div class="ctn">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-bottom:44px">
+      <div>
+        <div class="s-lbl reveal">Nouvelles</div>
+        <h2 class="s-ttl reveal">Actualités <em>récentes</em></h2>
+      </div>
+      <a href="actualites.html" class="btn-o reveal">Toutes les actualités →</a>
+    </div>
+    <div class="ac-grid" id="actuHome"></div>
+  </div>
+</section>
+
+<!-- PROCHAIN CONCERT -->
+<section style="background:var(--nv);padding:66px 0">
+  <div class="ctn" id="nextConcert"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="ctn">
+    <div class="s-lbl reveal">Nous rejoindre</div>
+    <h2 class="s-ttl reveal">Entrer en <em>contact</em></h2>
+    <div class="s-div reveal"></div>
+    <div class="ct-g">
+      <div class="reveal">
+        <h3>Envoyer un message</h3>
+        <form onsubmit="sendForm(event)">
+          <div class="fg"><label>Nom complet *</label><input type="text" placeholder="Votre nom" required></div>
+          <div class="fg"><label>Adresse email *</label><input type="email" placeholder="votre@email.com" required></div>
+          <div class="fg"><label>Objet</label>
+            <select>
+              <option>Demande d'information générale</option>
+              <option>Invitation / Prestation liturgique</option>
+              <option>Rejoindre la chorale</option>
+              <option>Achat d'album</option>
+              <option>Partenariat culturel</option>
+              <option>Presse / Médias</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="fg"><label>Message *</label><textarea placeholder="Votre message…" required></textarea></div>
+          <button type="submit" class="btn-g" style="width:100%">Envoyer le message ✉</button>
+        </form>
+      </div>
+      <div class="reveal">
+        <h3>Coordonnées</h3>
+        <div class="ci-list">
+          <div class="ci"><div class="ci-ic">📍</div><div><div class="ci-lbl">Siège</div><div class="ci-val">Lot B 294 Andranomanalina<br>Isotry — Antananarivo 101<br>Madagascar</div></div></div>
+          <div class="ci"><div class="ci-ic">📞</div><div><div class="ci-lbl">Téléphone Madagascar</div><div class="ci-val"><a href="tel:+261334120319">+261 33 41 203 19</a><br><a href="tel:+261330698061">+261 33 06 980 61</a><br><a href="tel:+261348507106">+261 34 85 071 06</a></div></div></div>
+          <div class="ci"><div class="ci-ic">📞</div><div><div class="ci-lbl">France</div><div class="ci-val"><a href="tel:+33669311399">+33 6 69 31 13 99</a></div></div></div>
+          <div class="ci"><div class="ci-ic">✉️</div><div><div class="ci-lbl">Email</div><div class="ci-val"><a href="mailto:choeurapl@gmail.com">choeurapl@gmail.com</a><br><a href="mailto:randriajj@yahoo.fr">randriajj@yahoo.fr</a></div></div></div>
+        </div>
+        <div class="soc-row">
+          <a href="https://www.facebook.com/apl.antsampiderannylanitra/" target="_blank" class="soc-btn">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            Facebook
+          </a>
+          <a href="https://www.youtube.com/results?search_query=apl+chorale+madagascar" target="_blank" class="soc-btn">YouTube</a>
+          <a href="galerie.html" class="soc-btn">📸 Galerie</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ctn">
+    <div class="ft-g">
+      <div class="ft-brand">
+        <h3>Antsam-Pideran'ny Lanitra</h3>
+        <p class="tl">"La Musique Classique dans l'Âme Malagasy"</p>
+        <p>Chorale catholique fondée en 2001 à Antananarivo, Madagascar. Plus de 20 ans d'évangélisation par la musique classique.</p>
+      </div>
+      <div class="ft-col"><h4>Navigation</h4><ul>
+        <li><a href="#about">À Propos</a></li>
+        <li><a href="concerts.html">Concerts</a></li>
+        <li><a href="galerie.html">Galerie Photos</a></li>
+        <li><a href="videos.html">Vidéos</a></li>
+        <li><a href="actualites.html">Actualités</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul></div>
+      <div class="ft-col"><h4>Liens</h4><ul>
+        <li><a href="#albums">Discographie</a></li>
+        <li><a href="https://www.facebook.com/apl.antsampiderannylanitra/" target="_blank">Page Facebook</a></li>
+        <li><a href="mailto:choeurapl@gmail.com">choeurapl@gmail.com</a></li>
+        <li><a href="#contact">Nous inviter</a></li>
+        <li><a href="#contact">Rejoindre l'APL</a></li>
+        <li><a href="admin/index.html">Administration</a></li>
+      </ul></div>
+    </div>
+    <div class="ft-bot">
+      <span>© <span id="year"></span> Chorale APL — Antsam-Pideran'ny Lanitra · Antananarivo, Madagascar</span>
+      <span class="ft-credo">Hivavaka aho, … ary hampivavaka</span>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button id="lbClose" onclick="closeLightbox()">✕</button>
+  <img src="" id="lbImg" alt="">
+  <div id="lbCap"></div>
+</div>
+
+<!-- MODAL ACTUALITÉ -->
+<div id="actuModal">
+  <div class="am-inner">
+    <button class="am-close" onclick="closeActu()">✕</button>
+    <div class="am-head"><h2 id="mTitle"></h2><p id="mMeta"></p></div>
+    <div class="am-body"><img src="" id="mImg" alt="" style="display:none"><div id="mBody"></div></div>
+  </div>
+</div>
+
+<div id="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
